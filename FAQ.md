@@ -196,3 +196,8 @@ e.g. 192.168.122.78 and 192.168.122.204.
  1. Deploy/manage/play with Domain Controller http://192.168.122.78:9990/
 
 ***
+
+#### Q: How do I force mod_cluster to use HTTPS instead of AJP?
+[Karm](https://github.com/Karm): A: [mod_cluster.conf & standalone-ha.xml](https://gist.github.com/Karm/6ac503924a1909564051)
+
+***
